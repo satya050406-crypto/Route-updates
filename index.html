@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instant Transportation Rate Calculator | OM PACKERS AND MOVERS UP STAFF</title>
+    <meta name="description" content="Calculate instant transportation rates with OM PACKERS AND MOVERS UP STAFF. Lucknow to Delhi route supported with various truck sizes.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i data-lucide="truck"></i>
+                <span>OM PACKERS AND MOVERS UP STAFF</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="calculator-panel">
+                <h1>Instant Transportation Rate Calculator</h1>
+                <p class="subtitle">Get fast and accurate shipping estimates for your business.</p>
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label for="pickup-city">Pickup City</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="map-pin"></i>
+                            <input type="text" id="pickup-city" placeholder="e.g. Lucknow" value="Lucknow">
+                        </div>
+                    </div>
+                    <div class="input-field">
+                        <label for="drop-city">Drop City</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="navigation"></i>
+                            <input type="text" id="drop-city" placeholder="e.g. Delhi" value="Delhi">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="load-type-selector staff-load-selector" style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; padding: 1rem; background: var(--gray-light); border-radius: 8px;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; cursor: pointer; font-weight: 500;">
+                        <input type="radio" name="staff-load-type" value="full" checked> Full Load
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; cursor: pointer; font-weight: 500;">
+                        <input type="radio" name="staff-load-type" value="part"> Part Load
+                    </label>
+                </div>
+
+                <div class="example-text">Example: <span>Lucknow to Delhi</span></div>
+
+                <button id="get-price-btn" class="primary-btn">
+                    <span>Get Price</span>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </section>
+
+            <section id="results-panel" class="results-panel hidden">
+                <div class="results-header">
+                    <h2>Available Truck Sizes & Rates</h2>
+                    <p id="route-display"></p>
+                </div>
+
+                <div class="pricing-grid" id="pricing-grid">
+                    <!-- Cards will be injected by JavaScript -->
+                </div>
+
+                <div class="enquiry-section">
+                    <p>Need a custom quote or have special requirements?</p>
+                    <a href="#" id="whatsapp-btn" class="whatsapp-btn">
+                        <i data-lucide="message-circle"></i>
+                        <span>Enquire on WhatsApp</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 OM PACKERS AND MOVERS UP STAFF. All rights reserved.</p>
+                <p><a href="manager.html" class="manager-link">Manager Login</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
